@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F6F1EC"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+    <!-- SIDEBAR KATEGORI -->
+    <LinearLayout
+        android:id="@+id/sidebar"
+        android:layout_width="145dp"
+        android:layout_height="match_parent"
+        android:layout_above="@id/footer"
+        android:orientation="vertical"
+        android:padding="25dp"
+        android:background="#FFF3E0">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp"
+            android:textSize="16sp"
+            android:text="MAKANAN"
+            style="@style/MenuCategory"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="MINUMAN"
+            android:layout_marginBottom="30dp"
+            style="@style/MenuCategory"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="SKINCARE"
+            android:layout_marginBottom="30dp"
+            style="@style/MenuCategory"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="GADGETS"
+            android:layout_marginBottom="30dp"
+            style="@style/MenuCategory"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="CLOTHES"
+            android:layout_marginBottom="30dp"
+            style="@style/MenuCategory"/>
+
+        <TextView
+            style="@style/MenuCategory"
+            android:layout_width="104dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp"
+            android:text="PERABOTAN"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="PERKAKAS"
+            android:layout_marginBottom="30dp"
+            style="@style/MenuCategory"/>
+    </LinearLayout>
+
+    <!-- LIST MENU DENGAN RECYCLERVIEW -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerMenu"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_toRightOf="@id/sidebar"
+        android:layout_above="@id/footer"
+        android:padding="16dp"
+        android:clipToPadding="false"/>
+
+    <!-- FOOTER -->
+    <include
+        android:id="@+id/footer"
+        layout="@layout/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+
+        android:layout_alignParentBottom="true" />
+
+</RelativeLayout>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F6F1EC"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- TITLE -->
+        <TextView
+            android:text="Help Center"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#C65D1E"
+            android:layout_marginBottom="12dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- ITEM 1 -->
+        <include
+            android:id="@+id/helpLogin"
+            layout="@layout/item_help_expand"/>
+
+        <!-- ITEM 2 -->
+        <include
+            android:id="@+id/helpBelanja"
+            layout="@layout/item_help_expand"/>
+
+        <!-- ITEM 3 -->
+        <include
+            android:id="@+id/helpPayment"
+            layout="@layout/item_help_expand"/>
+
+        <!-- ITEM 4 -->
+        <include
+            android:id="@+id/helpShipping"
+            layout="@layout/item_help_expand"/>
+
+        <!-- ITEM 5 -->
+        <include
+            android:id="@+id/helpProblem"
+            layout="@layout/item_help_expand"/>
+
+    </LinearLayout>
+</ScrollView>

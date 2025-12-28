@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:gravity="center"
+    android:background="@drawable/bg_card"
+    android:layout_margin="4dp">
+
+    <ImageView
+        android:id="@+id/imgProduct"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:src="@drawable/ic_launcher_foreground"
+        android:background="@drawable/bg_circle"
+        android:padding="6dp"/>
+
+    <TextView
+        android:id="@+id/tvProductName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Nama Produk"
+        android:textStyle="bold"
+        android:textSize="12sp"
+        android:maxLines="2"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/tvProductPrice"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rp 10.000"
+        android:textColor="#D35400"
+        android:textSize="11sp"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/btnAddToCart"
+        android:layout_width="match_parent"
+        android:layout_height="32dp"
+        android:text="+"
+        android:gravity="center"
+        android:textSize="16sp"
+        android:background="@drawable/bg_topup"
+        android:textColor="#fff"
+        android:layout_marginTop="8dp"/>
+</LinearLayout>

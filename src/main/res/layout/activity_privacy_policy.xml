@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F6F1EC"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- TITLE -->
+    <TextView
+        android:id="@+id/tvTitle"
+        android:text="Privacy Policy"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#C65D1E"
+        android:layout_margin="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <!-- CONTENT CARD -->
+    <LinearLayout
+        android:layout_below="@id/tvTitle"
+        android:layout_margin="16dp"
+        android:background="@drawable/bg_card"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="#6B3A0F"
+            android:lineSpacingExtra="6dp"
+            android:text="Belanjo menghargai dan melindungi privasi setiap pengguna. Data pribadi yang dikumpulkan digunakan hanya untuk keperluan layanan, transaksi, dan peningkatan kualitas aplikasi. Belanjo berkomitmen menjaga keamanan data dan tidak membagikannya kepada pihak ketiga tanpa persetujuan pengguna."/>
+    </LinearLayout>
+
+    <!-- BOTTOM NAV -->
+    <include
+        layout="@layout/bottom_nav"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"/>
+</RelativeLayout>

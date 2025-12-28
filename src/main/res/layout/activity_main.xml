@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F6F1EC"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    >
+
+
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:id="@+id/kotak"
+        android:layout_height="170dp"
+        android:background="#FFE6B8">
+
+
+        <LinearLayout
+            android:id="@+id/headerSaldo"
+            android:layout_width="match_parent"
+            android:layout_height="149dp"
+            android:layout_margin="16dp"
+
+            android:background="#FFE6B8"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+
+                <TextView
+                    android:id="@+id/tvUsername"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Beranda"
+                    android:textColor="@color/white"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tvSaldo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rp 0"
+                    android:textColor="#000"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+
+                    >
+
+                    <Button
+                        android:id="@+id/btnTopUp"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_marginRight="25dp"
+                        android:background="@drawable/bg_topup"
+                        android:gravity="center"
+                        android:text="➕"
+                        android:textSize="30sp"></Button>
+
+
+                    <Button
+                        android:id="@+id/btnTF"
+                        android:layout_width="50dp"
+                        android:layout_height="50dp"
+                        android:layout_gravity="center"
+                        android:background="@drawable/bg_topup"
+                        android:text="💸️"
+                        android:textSize="30dp">
+
+
+                    </Button>
+
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="  Top Up         Transfer">
+
+                </TextView>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+
+
+
+
+    </LinearLayout>
+
+    <!-- RECYCLERVIEW UNTUK PRODUK -->
+
+
+
+    <include
+        android:id="@+id/footer"
+        layout="@layout/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+
+        android:layout_alignParentBottom="true" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerProducts"
+        android:layout_width="match_parent"
+        android:layout_height="900dp"
+        android:layout_above="@id/footer"
+
+        android:layout_marginTop="165dp"
+        android:layout_marginBottom="-440dp"
+        android:clipToPadding="false"
+        android:padding="16dp" />
+
+</RelativeLayout>

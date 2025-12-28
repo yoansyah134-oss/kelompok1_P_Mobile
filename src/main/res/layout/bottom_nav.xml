@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="60dp"
+    android:orientation="horizontal"
+    android:background="#FFFFFF"
+    android:elevation="8dp"
+    android:padding="4dp">
+
+    <Button
+        android:id="@+id/btnHome"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="🏠\nHome"
+        android:textSize="11sp"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center"/>
+
+    <Button
+        android:id="@+id/btnMenu"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="📋\nMenu"
+        android:textSize="11sp"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center"/>
+
+    <Button
+        android:id="@+id/btnOrder"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="🛒\nOrder"
+        android:textSize="11sp"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center"/>
+
+    <Button
+        android:id="@+id/btnMe"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:text="👤\nMe"
+        android:textSize="11sp"
+        android:background="?attr/selectableItemBackground"
+        android:gravity="center"/>
+
+</LinearLayout>

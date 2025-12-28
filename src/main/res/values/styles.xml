@@ -1,0 +1,16 @@
+<!-- File: res/values/styles.xml -->
+<resources>
+    <!-- Base application theme -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#F5C16D</item>
+        <item name="colorPrimaryDark">#FFC77F</item>
+        <item name="colorAccent">#FFF89E</item>
+    </style>
+
+    <!-- Menu Category Style -->
+    <style name="MenuCategory">
+        <item name="android:textColor">#FFB39D</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+</resources>

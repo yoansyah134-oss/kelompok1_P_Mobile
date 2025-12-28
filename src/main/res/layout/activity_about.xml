@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F6F1EC"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/footerNav">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:text="About"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                android:layout_marginBottom="12dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <!-- CARD ABOUT -->
+            <LinearLayout
+                android:background="@drawable/bg_card"
+                android:padding="16dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:text="Belanjo adalah aplikasi e-commerce yang memudahkan Anda berbelanja berbagai kebutuhan sehari-hari dalam satu tempat.\n\nKami menghadirkan produk berkualitas ORI, aman, dan terpercaya dengan harga yang terjangkau untuk semua kalangan.\n\nMelalui Belanjo, pembeli dapat menikmati pengalaman belanja yang praktis, cepat, dan nyaman kapan saja dan di mana saja.\n\nKami berkomitmen untuk memberikan pelayanan terbaik serta membantu Anda mendapatkan produk yang sesuai dengan kebutuhan tanpa khawatir akan kualitas.\n\nBelanjo hadir sebagai solusi belanja cerdas untuk memenuhi kebutuhan Anda dengan lebih mudah dan efisien."
+                    android:textSize="13sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- BOTTOM NAV -->
+    <include
+        android:id="@+id/footerNav"
+        layout="@layout/bottom_nav"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"/>
+</RelativeLayout>
